@@ -1,0 +1,67 @@
+
+SWYNEX TECHNOLOGIES
+SECURITY ANALYST INTERNSHIP
+TASK 03
+
+PROJECT TITLE:
+Review Intentionally Vulnerable Lab
+
+1. PROJECT OVERVIEW
+
+This project analyzes fictional security observations
+using Python and Pandas.
+
+2. INPUT DATA
+
+Total records: 24
+Total columns: 6
+
+Fields:
+event_id
+asset
+service
+severity
+event_type
+decision
+
+3. ANALYSIS RESULTS
+
+Total analyzed records: 24
+Defensive findings: 7
+High risk flags: 4
+Medium risk flags: 3
+Review flags: 0
+
+4. DEFENSIVE FINDINGS
+
+The system identifies:
+- High severity events marked as allow.
+- Access denied events marked as allow.
+- Configuration changes marked as allow.
+- Missing required information.
+
+5. VALIDATION RESULTS
+
+test_id              test_case                         expected                       observed pass_fail                    evidence
+    T01           Normal input 24 records analyzed successfully            24 records analyzed      PASS   Analysis output row count
+    T02 Missing or empty input             Reject empty dataset        Input dataset is empty.      PASS    Empty dataset validation
+    T03   Constraint violation      Reject unsupported severity Invalid severity: {'critical'}      PASS Invalid severity validation
+
+6. TOOLS USED
+
+Python
+Pandas
+Google Colab
+
+7. LIMITATIONS
+
+- Input data is fictional.
+- Rules are heuristic review indicators.
+- Findings are not proof of vulnerabilities.
+- Human verification is required.
+- No real systems were accessed.
+
+8. CONCLUSION
+
+The project demonstrates a basic defensive
+security-event review and validation workflow.

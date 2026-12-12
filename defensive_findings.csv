@@ -1,0 +1,8 @@
+event_id,asset,service,severity,event_type,decision,risk_level,finding_status,finding_reason,recommended_action
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,HIGH,REVIEW_REQUIRED,Access denied event marked as allow,Verify authorization logic.
+EVENT-0004,LAB-02,Consultation,high,login,allow,HIGH,REVIEW_REQUIRED,High severity event marked as allow,Investigate access controls.
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,MEDIUM,REVIEW_REQUIRED,Configuration change marked as allow,Review change approval logs.
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,MEDIUM,REVIEW_REQUIRED,Configuration change marked as allow,Review change approval logs.
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,MEDIUM,REVIEW_REQUIRED,Configuration change marked as allow,Review change approval logs.
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,HIGH,REVIEW_REQUIRED,High severity event marked as allow | Configuration change marked as allow,Investigate access controls. | Review change approval logs.
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,HIGH,REVIEW_REQUIRED,Access denied event marked as allow,Verify authorization logic.

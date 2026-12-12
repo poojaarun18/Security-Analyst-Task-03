@@ -1,0 +1,25 @@
+event_id,asset,service,severity,event_type,decision,risk_level,finding_status,finding_reason,recommended_action
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,HIGH,REVIEW_REQUIRED,Access denied event marked as allow,Verify authorization logic.
+EVENT-0002,LAB-02,Installation,low,access_denied,deny,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0004,LAB-02,Consultation,high,login,allow,HIGH,REVIEW_REQUIRED,High severity event marked as allow,Investigate access controls.
+EVENT-0005,LAB-03,Repair,high,login,deny,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,MEDIUM,REVIEW_REQUIRED,Configuration change marked as allow,Review change approval logs.
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0009,LAB-02,Repair,low,access_denied,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,MEDIUM,REVIEW_REQUIRED,Configuration change marked as allow,Review change approval logs.
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0013,LAB-02,Repair,high,access_denied,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0014,LAB-01,Consultation,high,login,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,MEDIUM,REVIEW_REQUIRED,Configuration change marked as allow,Review change approval logs.
+EVENT-0016,LAB-01,Installation,low,configuration_change,deny,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0018,LAB-02,Installation,low,login,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0020,LAB-02,Repair,high,login,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0021,LAB-01,Consultation,low,access_denied,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,HIGH,REVIEW_REQUIRED,High severity event marked as allow | Configuration change marked as allow,Investigate access controls. | Review change approval logs.
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,NONE,NO_FLAG,No configured review rule triggered,Continue routine monitoring.
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,HIGH,REVIEW_REQUIRED,Access denied event marked as allow,Verify authorization logic.

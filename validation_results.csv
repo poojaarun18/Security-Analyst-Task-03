@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records analyzed successfully,24 records analyzed,PASS,Analysis output row count
+T02,Missing or empty input,Reject empty dataset,Input dataset is empty.,PASS,Empty dataset validation
+T03,Constraint violation,Reject unsupported severity,Invalid severity: {'critical'},PASS,Invalid severity validation
